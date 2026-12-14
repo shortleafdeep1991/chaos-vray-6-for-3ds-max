@@ -66,3 +66,4 @@ Yes. Set V-Ray 6 as the active renderer, then reassign lights and materials from
 V-Ray and 3ds Max are trademarks of Chaos Software and Autodesk respectively. This page covers the V-Ray 6 plugin for 3ds Max on Windows; features and shortcuts may vary by version and edition.
 
 <!-- m:0445c3476b -->
+
